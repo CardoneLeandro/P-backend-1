@@ -1,0 +1,8 @@
+export enum Status {
+  ACTIVE = 'active',
+  INACTIVE = 'inactive',
+  SUSPENDED = 'suspended',
+  PENDING = 'pending',
+  DELETED = 'deleted',
+  BANNED = 'banned',
+}
